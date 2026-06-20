@@ -1,0 +1,10 @@
+USAGE:-
+1. Run the app.py locally using streamlit
+2. Upload a valid X-ray image (test images are provided)
+3. Click **"Analyze & Generate Report"**
+4. View:
+   - Risk category
+   - Feature-level scores
+   - Diagnostic overlays and heatmaps
+   - Full AI-generated medical summary
+---
